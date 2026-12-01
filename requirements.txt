@@ -1,0 +1,10 @@
+streamlit>=1.66
+openai>=3.24
+langchain>=1.5
+langchain-openai>=1.8
+langchain-community>=0.4
+langchain-text-splitters>=1.1
+faiss-cpu>=1.16
+pypdf>=7.1
+pandas>=3.0
+python-dotenv>=1.2

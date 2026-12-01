@@ -1,7 +1,6 @@
 # Scout with tools
 import os
 from openai import OpenAI
-#from dotenv import load_dotenv
 from langchain.agents import create_agent
 from langchain.chat_models import init_chat_model
 from Scout_tools import get_expense_value, combine_expenses, sum_expenses, query_transactions
@@ -12,9 +11,8 @@ from langchain_community.vectorstores import FAISS
 import streamlit as st
 os.environ["OPENAI_API_KEY"] = st.secrets["OPENAI_API_KEY"]
 
-# the two lines below read the API KEY from the .env file and establish a connection to
-# the OpenAI API
-#load_dotenv()
+# the API key above comes from .streamlit/secrets.toml; this line creates the connection
+# to the OpenAI API
 client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
 
 # we will be using model gpt-4o-mini which is very cheap for what it does
